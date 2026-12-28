@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#21172d"><title>Hitna & Akash — A Little Surprise ❤️</title>
+<style>
+:root{--pink:#ffb7ce;--rose:#ff6f9f;--cream:#fff8fb;--muted:#eacbd7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--cream);font-family:Georgia,'Times New Roman',serif;background:radial-gradient(circle at 12% 8%,#714361 0,transparent 31%),radial-gradient(circle at 88% 82%,#71395e 0,transparent 32%),linear-gradient(145deg,#1b1427,#39213e 55%,#24162d);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.26;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:39px 39px}
+#sky{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+main{position:relative;z-index:1;width:min(700px,92%);margin:auto;padding:25px 0 48px}
+.kicker{text-align:center;font:700 10px Arial,sans-serif;letter-spacing:3px;color:#ffd6e4}
+h1{text-align:center;font-size:clamp(34px,8vw,59px);line-height:1.05;color:#ffe8ef;margin:14px 0;text-shadow:0 5px 28px #ff6f9f66}
+h2{color:#ffe5ee;font-size:26px;margin:10px 0}
+p{line-height:1.8}.sub{text-align:center;color:var(--muted);font:14px/1.8 Arial,sans-serif}
+.panel{position:relative;margin:17px auto;padding:26px 21px;border:1px solid #ffd4e34a;border-radius:27px;background:linear-gradient(145deg,#fff9fc15,#fff9fc08);box-shadow:0 20px 65px #09061166;backdrop-filter:blur(11px);text-align:center;overflow:hidden}
+.panel:after{content:"✧";position:absolute;right:17px;top:12px;color:#ffd5e4;font-size:23px;opacity:.55}
+.hidden{display:none!important}
+button{border:0;border-radius:999px;padding:14px 20px;margin:7px;background:linear-gradient(135deg,#ffd0dd,#ff78a5);color:#32182a;font-weight:800;font-size:14px;cursor:pointer;box-shadow:0 8px 25px #ff6f9f3d;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-3px);filter:brightness(1.07)}
+button.alt{background:#ffffff14;color:#ffe8ef;border:1px solid #ffffff48}
+button:active{transform:scale(.96)}
+.panda{font-size:92px;line-height:1.2;display:inline-block;filter:drop-shadow(0 8px 15px #0005);animation:pandaFloat 2.2s ease-in-out infinite}
+@keyframes pandaFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(-12px) rotate(3deg)}}
+.hamper{font-size:53px;letter-spacing:5px;animation:giftGlow 2s ease-in-out infinite}
+@keyframes giftGlow{50%{filter:drop-shadow(0 0 15px #ffb7ce);transform:scale(1.06)}}
+.heart{font-size:40px;animation:heartbeat 1.5s infinite}
+@keyframes heartbeat{0%,100%{transform:scale(1)}25%{transform:scale(1.14)}40%{transform:scale(1)}}
+.timeline{text-align:left;display:grid;gap:12px;margin:20px 0}
+.event{padding:14px 15px;border-radius:16px;background:#ffffff0d;border:1px solid #ffffff12;border-left:3px solid #ff9cba;animation:slideIn .65s both}
+.event:nth-child(2){animation-delay:.1s}.event:nth-child(3){animation-delay:.2s}.event:nth-child(4){animation-delay:.3s}.event:nth-child(5){animation-delay:.4s}.event:nth-child(6){animation-delay:.5s}
+@keyframes slideIn{from{opacity:0;transform:translateX(-18px)}to{opacity:1;transform:translateX(0)}}
+.event b{color:#ffd1df;display:block;margin-bottom:5px}.event span{font:14px/1.65 Arial,sans-serif;color:#f7e2e9}
+.note{font-size:17px;line-height:1.9;color:#fff0f5}
+.choice{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+textarea{width:100%;min-height:130px;border:1px solid #ffd4e377;border-radius:17px;padding:14px;background:#fff8fb;color:#32182a;font:15px/1.5 Arial,sans-serif;outline:none}
+textarea:focus{box-shadow:0 0 0 3px #ff9cba44}
+.small{font:12px/1.7 Arial,sans-serif;color:#e7c8d5}
+.popup{position:fixed;inset:0;z-index:10;background:#100a19e8;display:grid;place-items:center;padding:20px;animation:fade .25s}
+.popbox{max-width:450px;width:100%;padding:29px 22px;text-align:center;border-radius:27px;background:linear-gradient(145deg,#693b56,#34203f);border:1px solid #ffd4e377;box-shadow:0 20px 80px #0009;animation:pop .35s}
+@keyframes pop{from{opacity:0;transform:scale(.82)}to{opacity:1;transform:scale(1)}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+.float{position:fixed;bottom:-35px;z-index:0;pointer-events:none;animation:rise linear forwards;opacity:.85}
+@keyframes rise{to{transform:translateY(-115vh) rotate(35deg);opacity:0}}
+footer{text-align:center;color:#d9b7c6;font:12px Arial,sans-serif;margin:25px 0}
+</style></head>
+<body><div id="sky"></div><main>
+<section id="welcome" class="panel">
+ <div class="kicker">A LITTLE SURPRISE, MADE JUST FOR YOU</div>
+ <div class="panda">🐼</div><div class="hamper">💐🎁🌷</div>
+ <h1>Akash, ye tumhare liye…</h1>
+ <p class="sub">Panda tumhare liye ek cute sa flower hamper lekar aaya hai.<br>Tap karke receive karoge? 🥹</p>
+ <button onclick="receiveGift()">RECEIVE YOUR HAMPER 💗</button>
+ <p class="small">With lots of warmth — Hitna</p>
+</section>
+
+<section id="memories" class="panel hidden">
+ <div class="heart">🌸</div><div class="kicker">OUR LITTLE STORY</div><h1>Hamari memories…</h1>
+ <p class="sub">Har month perfect nahi tha, but har memory ne hume kuch na kuch sikhaya.</p>
+ <div class="timeline">
+  <div class="event"><b>January 🌧️</b><span>Hamari shuruaat hi jhagde se hui…</span></div>
+  <div class="event"><b>February 🌤️</b><span>Phir baatein solve hui aur humne sab theek karne ki koshish ki.</span></div>
+  <div class="event"><b>March • April • May 🌷</b><span>Ye months achhe the. Sab sorted tha, hum khush the, aur kaafi beautiful memories bani.</span></div>
+  <div class="event"><b>June 🥺</b><span>Phir ek baar jhagda hua. Tumhare mummy-papa ke baare mein maine gusse mein jo hurtful baatein boli, uske liye dil se sorry. Mujhe aisa bilkul nahi kehna chahiye tha.</span></div>
+  <div class="event"><b>June se Diwali tak 🪔</b><span>Dheere-dheere cheezein phir normal hui aur humne achhe moments share kiye.</span></div>
+  <div class="event"><b>Diwali ke baad 💭</b><span>Phir se misunderstandings aur jhagde chal rahe hain. Mujhe pata hai is sab ne tumhe hurt kiya hoga.</span></div>
+ </div>
+ <button onclick="show('sorry')">EK BAAT DIL SE KEHNI HAI →</button>
+</section>
+
+<section id="sorry" class="panel hidden">
+ <div class="heart">💗</div><div class="kicker">PLEASE READ THIS WITH AN OPEN HEART</div><h1>I'm truly sorry, Akash.</h1>
+ <p class="note">Sabse pehle, tumhare mummy-papa ke liye maine jo bhi galat bola tha, uske liye main genuinely sorry hoon. Gusse mein boli hui baaton ka koi excuse nahi hota. Mujhe unki respect karni chahiye thi, aur main apni galti accept karti hoon.</p>
+ <p class="note">Mere ex ki wajah se bhi humare beech misunderstandings hui hain. Lekin main tumhe honestly samjhana chahti hoon: mera past mere liye past hai. Main apne ex ke baare mein nahi sochti, aur na hi kisi aur ladke ko lekar tumhare saath confusion rakhna chahti hoon. Mujhe kisi aur se kuch nahi chahiye. Tum mere liye important ho.</p>
+ <p class="note">Main ye sab tum par pressure daalne ke liye nahi keh rahi. Main bas chahti hoon ki tum meri baat aur meri feelings samjho. Main apni galtiyon ko sirf words se nahi, apne behaviour se bhi better karna chahti hoon.</p>
+ <button onclick="show('forgive')">KYA TUM MUJHE MAAF KAR PAOGE? 🥺</button>
+</section>
+
+<section id="forgive" class="panel hidden">
+ <div class="heart">🥺❤️</div><h1>Can you forgive me?</h1>
+ <p class="note">Main jaanti hoon sorry kehna easy hai, lekin hurt bhoolna easy nahi. Tum jo feel karte ho, woh mere liye important hai.</p>
+ <div class="choice"><button onclick="forgiveYes()">HAAN, MAI MAAF KARTA HOON ❤️</button><button class="alt" onclick="forgiveNo()">ABHI NAHI…</button></div>
+ <p class="small">Tumhara honest answer jo bhi ho, main uski respect karungi.</p>
+</section>
+
+<section id="relationship" class="panel hidden">
+ <div class="kicker">HITNA & AKASH</div><h1>Hum kya hain? 💞</h1>
+ <p class="note">Main tumhari feelings jaan-na chahti hoon. Jo tumhare dil mein hai, bina kisi pressure ke choose karna.</p>
+ <div class="choice">
+  <button onclick="relation('Friend / Just Friends','🙂🤝🌼')">FRIEND / JUST FRIENDS</button>
+  <button onclick="relation('Best Friends','🥹🫶💛✨')">BEST FRIENDS</button>
+  <button onclick="relation('Love','😘💋❤️‍🔥💞😍💗')">LOVE ❤️</button>
+ </div><p class="small">Koi bhi choice galat nahi hai. Bas honestly choose karna.</p>
+</section>
+
+<section id="feelings" class="panel hidden">
+ <div class="kicker">YOUR TURN, AKASH</div><h1>Ab tumhare dil ki baat…</h1>
+ <p class="note">Tum kya feel karte ho? Humare baare mein kya sochte ho? Aage kya chahte ho? Jo bhi hai, honestly likh dena. Main bina argue kiye sunna chahti hoon.</p>
+ <textarea id="reply" placeholder="Akash, main tumse ye kehna chahta hoon…"></textarea>
+ <button onclick="sendReply()">SEND YOUR HEART'S MESSAGE ❤️</button>
+ <p class="small">WhatsApp khulega. Message bhejne ke liye WhatsApp mein Send dabana hoga.</p>
+</section>
+
+<section id="final" class="panel hidden">
+ <div class="panda">🐼</div><div class="hamper">💐💗🌷</div><h1>One last thing…</h1>
+ <p class="note">Akash, tumhare aur tumhari family ke liye meri taraf se Happy New Year. Aap sabki life khushiyon, good health, peace aur success se bhari rahe.</p>
+ <p class="note">Mummy-papa ko meri taraf se respect aur New Year wishes dena. Aur meri taraf se unse ek baar phir sorry kehna. Main dil se chahti hoon ki aane wala saal hum sabke liye better ho. ❤️</p>
+ <p class="small">Thank you for reading everything. — Hitna</p><button onclick="closeAll()">CLOSE SURPRISE ✨</button>
+</section>
+<footer>Made with honesty, memories & a little hope — Hitna ❤️</footer>
+</main>
+<div id="popup" class="popup hidden"><div class="popbox"><div style="font-size:42px">💗</div><div class="kicker">EK CHHOTI SI BAAT</div><p id="popText" class="note"></p><button onclick="closePopup()">OKAY ❤️</button></div></div>
+<script>
+const OWNER="919925565328";let selectedRelation="";let popupNext="";
+function notify(text){window.open("https://wa.me/"+OWNER+"?text="+encodeURIComponent(text),"_blank","noopener");}
+function show(id){document.querySelectorAll("main section").forEach(s=>s.classList.add("hidden"));document.getElementById(id).classList.remove("hidden");window.scrollTo({top:0,behavior:"smooth"});floatHearts();}
+function receiveGift(){show("memories");}
+function forgiveYes(){show("relationship");}
+function forgiveNo(){popupNext="relationship";document.getElementById("popText").textContent="Main samajh sakti hoon. Shayad tumhe time chahiye. Main apni galti ko lightly nahi le rahi. Jab tum ready ho tab baat kar lena. Main tumhari feelings aur space ki respect karungi. ❤️";document.getElementById("popup").classList.remove("hidden");}
+function closePopup(){document.getElementById("popup").classList.add("hidden");if(popupNext){const next=popupNext;popupNext="";show(next);}}
+function relation(r,e){selectedRelation=r;popupNext="feelings";document.getElementById("popText").textContent=e+"  Tumne choose kiya: "+r+". Thank you for being honest.";document.getElementById("popup").classList.remove("hidden");setTimeout(()=>{if(!document.getElementById("popup").classList.contains("hidden")){closePopup();}},1700);}
+function sendReply(){const m=document.getElementById("reply").value.trim();if(!m){alert("Pehle apne dil ki baat likho ❤️");return;}notify("Akash ka answer for Hitna:\nRelation: "+selectedRelation+"\n\nDil ki baat:\n"+m);show("final");}
+function closeAll(){document.body.innerHTML='<main style="text-align:center;padding-top:22vh"><div style="font-size:90px">🌙</div><h1>Surprise closed.</h1><p style="color:#f4d8e2">Thank you for being here. Take care, Akash. ❤️</p><p style="color:#d9b7c6">— Hitna</p></main>';}
+function floatHearts(){for(let i=0;i<12;i++){const e=document.createElement("span");e.className="float";e.textContent=["💗","✨","🌸","♡"][Math.floor(Math.random()*4)];e.style.left=Math.random()*100+"vw";e.style.animationDuration=(4+Math.random()*4)+"s";e.style.fontSize=(13+Math.random()*18)+"px";document.body.appendChild(e);setTimeout(()=>e.remove(),8500);}}
+setInterval(()=>{const e=document.createElement("span");e.className="float";e.textContent=["✦","♡","✨"][Math.floor(Math.random()*3)];e.style.left=Math.random()*100+"vw";e.style.animationDuration=(6+Math.random()*5)+"s";e.style.fontSize="16px";document.body.appendChild(e);setTimeout(()=>e.remove(),12000);},950);
+</script></body></html>
